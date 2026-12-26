@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>OldSoul Antiques by Natalia</title>
+
+  <link rel="stylesheet" href="CSSproducts.css">
+
+  <!-- FONTS -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600&family=Cinzel:wght@400;500;600&family=Cormorant+Garamond:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+  <!-- ICONS -->
+  <script src="https://kit.fontawesome.com/6d2ea823d0.js" crossorigin="anonymous"></script>
+</head>
+
+<body>
+
+<!-- TOAST -->
+<div class="toast" id="toast"></div>
+
+<!-- NAVBAR -->
+<nav class="navbar">
+  <a class="nav-logo" href="HomePage.html">
+    <img class="logo-emblem" src="Logo oldsoul.png" alt="OldSoul Logo">
+  </a>
+
+  <ul class="nav-links">
+    <li><a href="HomePage.html">Home</a></li>
+    <li><a href="AboutUs.html">About</a></li>
+    <li><a href="Products.html">Products</a></li>
+    <li><a href="Contacte.html">Contact</a></li>
+  </ul>
+
+  <div class="nav-right">
+
+    <!-- SEARCH -->
+    <div class="search-box">
+      <input
+        type="text"
+        id="globalSearch"
+        placeholder="Search products, pages..."
+        autocomplete="off"
+      >
+      <i class="fa-solid fa-magnifying-glass" id="searchBtn"></i>
+    </div>
+
+    <!-- FAVORITE -->
+    <a href="Favorite.html" class="icon-link">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+        <path d="M12 21s-8-4.5-8-11a4.5 4.5 0 0 1 8-2 4.5 4.5 0 0 1 8 2c0 6.5-8 11-8 11z"/>
+      </svg>
+    </a>
+
+    <!-- CART -->
+    <a href="Cos de cumparaturi.html" class="icon-link">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+        <path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/>
+        <line x1="3" y1="6" x2="21" y2="6"/>
+        <path d="M16 10a4 4 0 0 1-8 0"/>
+      </svg>
+    </a>
+
+  </div>
+</nav>
+
+<!-- PRODUCT SECTION -->
+<section class="product-section">
+
+  <div class="product-gallery">
+
+    <div class="main-image">
+      <img id="mainProductImage" src="Emerald Cup.png" alt="Emerald Cup">
+    </div>
+
+    <div class="thumbnail-container">
+      <img class="thumbnail" src="Emerald Cup.png" alt="">
+      <img class="thumbnail active" src="Emerald Cup 1.png" alt="">
+      <img class="thumbnail" src="Emerald Cup 2.png" alt="">
+      <img class="thumbnail" src="Emerald Cup 3.png" alt="">
+    </div>
+
+  </div>
+
+  <div class="product-details">
+
+    <h2>Emerald Cup</h2>
+
+   <p>
+                        This spectacular <strong>Imperial Jeweled Chalice</strong> exudes breathtaking medieval majesty and regal splendor, serving as a magnificent decorative masterpiece. Expertly crafted with an antique gold-finished metal body, the goblet features intricate gothic relief patterns and delicate filigree carvings. 
+                        The upper bowl is lavishly encrusted with large, teardrop-shaped emerald green gemstones, beautifully contrasted against deep red enamel accents embedded within the ornate framing. A highly detailed, ribbed central node connects the upper cup to a wide, flared base that is further embellished with smaller matching green jewels for perfect symmetry. Set in a warm library background with glowing candles, leather books, and ancient maps, this luxurious historic vessel serves as a captivating centerpiece, adding a touch of fantasy, wealth, and sophisticated charm to any collection.
+                        </p>
+
+    <div class="buy-section">
+      <span class="price">1,850 MDL</span>
+
+      <button class="add-btn" id="addToBag">Add to Bag</button>
+      <button class="fav-btn" id="addToFav">Favorite ♡</button>
+    </div>
+
+  </div>
+
+</section>
+
+<!-- TECHNICAL DETAILS -->
+<section class="technical-details">
+  <h2>Technical Details:</h2>
+   <ul>
+                        <li><b>Type:</b> Ornate Royal Chalice / Decorative Byzantine Goblet</li>
+                        <li><b>Material:</b> Premium cast alloy with an antiqued gold finish, encrusted with faux emerald and ruby glass crystals</li>
+                        <li><b>Core:</b> Wide-rimmed ceremonial bowl lined with a lustrous, polished gold interior coating</li>
+                        <li><b>Gems & Filigree:</b> Intricate gothic relief scrollwork featuring large, teardrop-cut emerald green cabochons set against deep red enamel accents</li>
+                        <li><b>Support:</b> Finely detailed fluted stem with a central ornate knop, resting on a wide, flared base studded with matching green crystals</li>
+                        <li><b>Aesthetics:</b> Stunning medieval fantasy design that serves as a high-impact decorative masterpiece, ideal for historical collections, luxury props, or dramatic table centerpieces</li>
+                    </ul>
+</section>
+
+<!-- FOOTER -->
+<footer>
+
+  <div class="footer-grid">
+
+    <div class="footer-col">
+      <h4>LINKS</h4>
+      <ul>
+        <li><a href="#">Antiques Online</a></li>
+        <li><a href="#">Buy Antiques</a></li>
+        <li><a href="#">Sell Antiques</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-col">
+      <h4>PARTNERS</h4>
+      <ul>
+        <li><a href="#">Design Studio</a></li>
+        <li><a href="#">Music Partner</a></li>
+      </ul>
+    </div>
+
+    <div class="newsletter-form">
+      <h4>NEWSLETTER</h4>
+
+      <input type="email" placeholder="Enter your email">
+      <button class="primary-btn">Subscribe</button>
+
+      <p class="privacy">Your data is confidential.</p>
+    </div>
+
+    <div class="footer-col">
+      <h4>FACEBOOK</h4>
+      <a href="https://facebook.com" target="_blank">
+        <img src="Facebook oldsoul.png" alt="Facebook">
+      </a>
+    </div>
+
+  </div>
+
+  <!-- CONTACT -->
+  <div class="footer-contact">
+    <p>Strada Florilor 14/1, Chisinau, Moldova</p>
+  </div>
+
+</footer>
+
+<!-- COPYRIGHT -->
+<div class="copyright-bar">
+  <span>© OldSoul Antiques by Natalia</span>
+</div>
+
+<script src="Script.js"></script>
+
+</body>
+</html>

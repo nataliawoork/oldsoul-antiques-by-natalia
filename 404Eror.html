@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>404</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Cormorant+Garamond:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+:root{
+  --white:#FFF7EF;
+  --dark:#3d0a0a;
+  --gold:#C8A27A;
+  --gold-light:#e0c87a;
+  --text:#3a251d;
+}
+
+body{
+  margin:0;
+  height:100vh;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+
+  font-family:'Cormorant Garamond', serif;
+
+  background:
+    radial-gradient(circle at top, rgba(200,162,122,0.15), transparent 60%),
+    radial-gradient(circle at bottom, rgba(61,10,10,0.85), #120202),
+    url("Background.png");
+
+  background-size:cover;
+  background-position:center;
+}
+
+.container{
+  text-align:center;
+  color:var(--white);
+  padding:40px;
+}
+
+.code{
+  font-size:140px;
+  font-weight:300;
+  letter-spacing:6px;
+
+  color:var(--gold-light);
+
+  text-shadow:0 10px 40px rgba(0,0,0,0.6);
+
+  animation:float 3s ease-in-out infinite;
+}
+
+.title{
+  font-size:34px;
+  margin-top:10px;
+  letter-spacing:2px;
+}
+
+.text{
+  font-size:18px;
+  margin-top:12px;
+  color:#d8c8b8;
+}
+
+.btn{
+  margin-top:30px;
+  display:inline-block;
+
+  padding:12px 28px;
+
+  border:1px solid var(--gold-light);
+  color:var(--white);
+
+  text-decoration:none;
+
+  transition:0.3s;
+
+  font-family:'Playfair Display', serif;
+  letter-spacing:1px;
+}
+
+.btn:hover{
+  background:var(--gold-light);
+  color:var(--dark);
+}
+
+.glow{
+  position:absolute;
+  width:300px;
+  height:300px;
+  background:radial-gradient(circle, rgba(200,162,122,0.25), transparent 70%);
+  filter:blur(20px);
+  top:20%;
+  left:50%;
+  transform:translateX(-50%);
+  pointer-events:none;
+}
+
+@keyframes float{
+  0%,100%{transform:translateY(0);}
+  50%{transform:translateY(-10px);}
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="glow"></div>
+
+<div class="container">
+  <div class="code">404</div>
+
+  <div class="title">Page not found</div>
+
+  <div class="text">
+    The accessed resource does not exist or has been moved.
+  </div>
+
+  <a class="btn" href="HomePage.html">Back to top</a>
+</div>
+
+</body>
+</html>

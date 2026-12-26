@@ -1,0 +1,777 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- META -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- TITLE -->
+    <title>OldSoul Antiques</title>
+
+    <!-- GOOGLE FONTS -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500;600&display=swap" rel="stylesheet">
+
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600&display=swap" rel="stylesheet">
+
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500;600&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="Products.css">
+    <link rel="stylesheet" href="Style.css">
+
+    <!-- FONT AWESOME -->
+    <script src="https://kit.fontawesome.com/7a4b62b0a4.js" crossorigin="anonymous"></script>
+</head>
+
+<body>
+
+<!-- =========================================================
+     NAVBAR
+========================================================= -->
+
+<header>
+    <nav>
+
+        <a class="nav-logo" href="HomePage.html">
+            <img class="logo-emblem" src="Logo oldsoul.png" alt="Logo">
+        </a>
+
+        <ul class="nav-links">
+            <li><a href="HomePage.html">HomePage</a></li>
+            <li><a href="AboutUs.html">About us</a></li>
+            <li><a href="Products.html">Products</a></li>
+            <li><a href="Contacte.html">Contacts</a></li>
+        </ul>
+
+        <div class="nav-right">
+
+            <!-- SEARCH -->
+            <div class="search-box">
+
+                <input
+                    type="text"
+                    id="globalSearch"
+                    placeholder="Search..."
+                >
+
+                <i class="fa-solid fa-magnifying-glass"></i>
+
+            </div>
+
+            <!-- FAVORITE -->
+            <a href="Favorite.html" class="icon-link">
+
+                <svg width="22" height="22" viewBox="0 0 24 24"
+                     fill="none" stroke="currentColor" stroke-width="1.8">
+
+                    <path d="M12 21s-8-4.5-8-11a4.5 4.5 0 0 1 8-2 4.5 4.5 0 0 1 8 2c0 6.5-8 11-8 11z"/>
+                </svg>
+
+            </a>
+
+            <!-- CART -->
+            <div class="cart-icon">
+
+                <a href="Cos de cumparaturi.html">
+
+                    <svg width="22" height="22" viewBox="0 0 24 24"
+                         fill="none" stroke="currentColor" stroke-width="1.8">
+
+                        <path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/>
+
+                        <line x1="3" y1="6" x2="21" y2="6"/>
+
+                        <path d="M16 10a4 4 0 0 1-8 0"/>
+
+                    </svg>
+
+                </a>
+
+            </div>
+
+        </div>
+
+    </nav>
+</header>
+
+<!-- =========================================================
+     HERO
+========================================================= -->
+
+<section class="hero">
+
+    <div class="hero-slide active"
+         style="background-image: url('Front img for products.png')">
+
+        <div class="hero-text" id="products">
+            <h1>Products</h1>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- =========================================================
+     PRODUCTS
+========================================================= -->
+
+<section class="products-section">
+
+    <!-- FILTER -->
+    <div class="products-container">
+
+        <div class="filter-box">
+
+            <h3>Antiques Collection</h3>
+
+            <div class="filter-buttons">
+
+                <button data-filter="all">All</button>
+                <button data-filter="hourglass">Hourglasses</button>
+                <button data-filter="vase">Vases</button>
+                <button data-filter="lamp">Lamps</button>
+                <button data-filter="watch">Watches</button>
+                <button data-filter="decor">Decor</button>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- PRODUCTS GRID -->
+    <div class="products-container" id="productsContainer">
+
+        <!-- CARD -->
+        <!-- CARD -->
+<div class="card decor" id="Bronze Astrolabe">
+
+    <img src="product Bronze Astrolabe.png" alt="Bronze Astrolabe">
+
+    <h2>Bronze Astrolabe</h2>
+
+    <p>
+        A complex astronomical instrument made of metal,
+        perfect for a classic study.
+    </p>
+
+    <span>1,200 MDL</span>
+
+    <a href="Bronze Astrolab.html" class="arrow-btn">
+        <img src="Arow.png" alt="arrow">
+    </a>
+
+</div>
+
+<!-- CARD -->
+<div class="card decor" id="Victorian Globe">
+
+    <img src="product Victorian Globe.png" alt="Victorian Globe">
+
+    <h2>Victorian Globe</h2>
+
+    <p>
+        Detailed spherical map on an elegant stand
+        with intricate carved motifs.
+    </p>
+
+    <span>1,450 MDL</span>
+
+    <a href="Victorian Globe.html" class="arrow-btn">
+        <img src="Arow.png" alt="arrow">
+    </a>
+
+</div>
+
+<!-- CARD -->
+<div class="card hourglass" id="Gothic Hourglasses">
+
+    <img src="Product Gothic Hourglass.png" alt="Gothic Hourglasses">
+
+    <h2>Gothic Hourglass</h2>
+
+    <p>
+        A striking timekeeper featuring brass pillars
+        and fine decorative sand.
+    </p>
+
+    <span>850 MDL</span>
+
+    <a href="Gothic Hourglass.html" class="arrow-btn">
+        <img src="Arow.png" alt="arrow">
+    </a>
+
+</div>
+
+<!-- CARD -->
+<div class="card hourglass" id="Floral Hourglasses">
+
+    <img src="Product Floral Hourglass.png" alt="Floral Hourglasses">
+
+    <h2>Floral Hourglass</h2>
+
+    <p>
+        A delicate piece with hand-painted patterns,
+        ideal for feminine decor.
+    </p>
+
+    <span>950 MDL</span>
+
+    <a href="Floral Hourglass.html" class="arrow-btn">
+        <img src="Arow.png" alt="arrow">
+    </a>
+
+</div>
+
+<!-- CARD -->
+<div class="card decor" id="Maritime Telescope">
+
+    <img src="Product Maritime Telescope.png" alt="Maritime Telescope">
+
+    <h2>Maritime Telescope</h2>
+
+    <p>
+        A brass decorative piece inspired by the era
+        of great naval explorations.
+    </p>
+
+    <span>1,100 MDL</span>
+
+    <a href="Maritime Telescope.html" class="arrow-btn">
+        <img src="Arow.png" alt="arrow">
+    </a>
+
+</div>
+
+<!-- CARD -->
+<div class="card decor" id="Vintage Microscope">
+
+    <img src="ProductVintage Microscope.png" alt="Vintage Microscope">
+
+    <h2>Vintage Microscope</h2>
+
+    <p>
+        A historical replica that adds an intellectual
+        touch to any library shelf.
+    </p>
+
+    <span>1,300 MDL</span>
+
+    <a href="Vintage Microscope.html" class="arrow-btn">
+        <img src="Arow.png" alt="arrow">
+    </a>
+
+</div>
+
+<!-- CARD -->
+<div class="card vase" id="Filigree Vase">
+
+    <img src="Product Filigree Vase.png" alt="Filigree Vase">
+
+    <h2>Filigree Vase</h2>
+
+    <p>
+        Fine porcelain piece with handcrafted metallic
+        filigree elements.
+    </p>
+
+    <span>1,600 MDL</span>
+
+    <a href="Filigree Vase.html" class="arrow-btn">
+        <img src="Arow.png" alt="arrow">
+    </a>
+
+</div>
+
+<!-- CARD -->
+<div class="card vase" id="Ewer Vase">
+
+    <img src="Product Ewer Vase.png" alt="Ewer Vase">
+
+    <h2>Ewer Vase</h2>
+
+    <p>
+        Tall amphora-style vessel decorated with ornate
+        reliefs and a curved handle.
+    </p>
+
+    <span>1,750 MDL</span>
+
+    <a href="Ewer Vase.html" class="arrow-btn">
+        <img src="Arow.png" alt="arrow">
+    </a>
+
+</div>
+
+<!-- CARD -->
+<div class="card lamp" id="Emerald Lamp">
+
+    <img src="Product 2 Emerald Lamp top selling.png" alt="Emerald Lamp">
+
+    <h2>Emerald Lamp</h2>
+
+    <p>
+        Classic "Banker" style desk lamp offering
+        warm light and a retro aesthetic.
+    </p>
+
+    <span>2,100 MDL</span>
+
+    <a href="Emerald Lamp.html" class="arrow-btn">
+        <img src="Arow.png" alt="arrow">
+    </a>
+
+</div>
+
+<!-- CARD -->
+<div class="card lamp" id="Tiffany Lamp">
+
+    <img src="Product Tiffany Lamp.png" alt="Tiffany Lamp">
+
+    <h2>Tiffany Lamp</h2>
+
+    <p>
+        A true masterpiece featuring a colorful
+        stained-glass mosaic lampshade.
+    </p>
+
+    <span>2,800 MDL</span>
+
+    <a href="Tiffany Lamp.html" class="arrow-btn">
+        <img src="Arow.png" alt="arrow">
+    </a>
+
+</div>
+
+<!-- CARD -->
+<div class="card decor" id="Blue Gramophone">
+
+    <img src="Product 3 Blue Gramaphone For the home.png" alt="Blue Gramophone">
+
+    <h2>Blue Gramophone</h2>
+
+    <p>
+        Classic record player design featuring
+        a unique blue floral horn.
+    </p>
+
+    <span>3,500 MDL</span>
+
+    <a href="Blue Gramophone.html" class="arrow-btn">
+        <img src="Arow.png" alt="arrow">
+    </a>
+
+</div>
+
+<!-- CARD -->
+<div class="card decor" id="Pink Gramophone">
+
+    <img src="Product Pink Gramophone.png" alt="Pink Gramophone">
+
+    <h2>Pink Gramophone</h2>
+
+    <p>
+        A romantic collector's piece blending
+        retro music with pastel style.
+    </p>
+
+    <span>3,500 MDL</span>
+
+    <a href="Pink Gramophone.html" class="arrow-btn">
+        <img src="Arow.png" alt="arrow">
+    </a>
+
+</div>
+
+<!-- CARD -->
+<div class="card decor" id="Chalice Set">
+
+    <img src="Product 2 Silver Globets  Whats New.png" alt="Chalice Set">
+
+    <h2>Chalice Set</h2>
+
+    <p>
+        Two engraved metallic cups decorated
+        with vibrant ruby-red stones.
+    </p>
+
+    <span>2,310 MDL</span>
+
+    <a href="Chalice Set.html" class="arrow-btn">
+        <img src="Arow.png" alt="arrow">
+    </a>
+
+</div>
+
+<!-- CARD -->
+<div class="card decor" id="Emerald Cup">
+
+    <img src="Product Emerald Cup.png" alt="Emerald Cup">
+
+    <h2>Emerald Cup</h2>
+
+    <p>
+        A single ceremonial goblet with green
+        inserts inspired by royal designs.
+    </p>
+
+    <span>1,850 MDL</span>
+
+    <a href="Emerald Cup.html" class="arrow-btn">
+        <img src="Arow.png" alt="arrow">
+    </a>
+
+</div>
+
+<!-- CARD -->
+<div class="card watch" id="Enameled Watch">
+
+    <img src="Product 1 Pocket Watch Whats New.png" alt="Enameled Watch">
+
+    <h2>Enameled Watch</h2>
+
+    <p>
+        A pocket watch featuring a painted idyllic
+        scene, a refined accessory.
+    </p>
+
+    <span>1,340 MDL</span>
+
+    <a href="Enameled Watch.html" class="arrow-btn">
+        <img src="Arow.png" alt="arrow">
+    </a>
+
+</div>
+
+<!-- CARD -->
+<div class="card watch" id="Gilded Watch">
+
+    <img src="Product Gilded Watch.png" alt="Gilded Watch">
+
+    <h2>Gilded Watch</h2>
+
+    <p>
+        A sculpted pendant with mythological
+        details and an antique finish.
+    </p>
+
+    <span>1,200 MDL</span>
+
+    <a href="Gilded Watch.html" class="arrow-btn">
+        <img src="Arow.png" alt="arrow">
+    </a>
+
+</div>
+
+<!-- CARD -->
+<div class="card vase" id="Anubis Jar">
+
+    <img src="Product 3 Anubis Vase Whats New.png" alt="Anubis Jar">
+
+    <h2>Anubis Jar</h2>
+
+    <p>
+        A thematic vessel inspired by Ancient Egypt,
+        rich in golden details.
+    </p>
+
+    <span>3,670 MDL</span>
+
+    <a href="Anubis Jar.html" class="arrow-btn">
+        <img src="Arow.png" alt="arrow">
+    </a>
+
+</div>
+
+<!-- CARD -->
+<div class="card vase" id="Porcelain Amphora">
+
+    <img src="Product Porcelain Amphora.png" alt="Porcelain Amphora">
+
+    <h2>Porcelain Amphora</h2>
+
+    <p>
+        A noble vase with a classic pattern
+        and gilded curved handles.
+    </p>
+
+    <span>2,200 MDL</span>
+
+    <a href="Porcelain Amphora.HTML" class="arrow-btn">
+        <img src="Arow.png" alt="arrow">
+    </a>
+
+</div>
+
+<!-- CARD -->
+<div class="card decor" id="Baroque Mirror">
+
+    <img src="Product 4 Vintage Mirror Whats New.png" alt="Baroque Mirror">
+
+    <h2>Baroque Mirror</h2>
+
+    <p>
+        Tabletop mirror with a rich frame
+        supported by discrete statuettes.
+    </p>
+
+    <span>2,890 MDL</span>
+
+    <a href="Baroque Mirror.html" class="arrow-btn">
+        <img src="Arow.png" alt="arrow">
+    </a>
+
+</div>
+
+<!-- CARD -->
+<div class="card decor" id="Mirror Sconce">
+
+    <img src="Product Mirror Sconce.png" alt="Mirror Sconce">
+
+    <h2>Mirror Sconce</h2>
+
+    <p>
+        A spectacular hybrid object designed
+        to beautifully reflect candlelight.
+    </p>
+
+    <span>2,550 MDL</span>
+
+    <a href="Mirror Sconce.html" class="arrow-btn">
+        <img src="Arow.png" alt="arrow">
+    </a>
+
+</div>
+
+</section>
+
+<!-- =========================================================
+     FOOTER
+========================================================= -->
+
+<footer>
+
+    <div class="footer-grid">
+
+        <!-- LINKS -->
+        <div class="footer-col">
+
+            <h4>LINK-URI</h4>
+
+            <ul>
+                <li><a href="#">Antichitati Online</a></li>
+                <li><a href="#">Targ Antichitari</a></li>
+                <li><a href="#">Magazin Antichitari</a></li>
+                <li><a href="#">Cumpara Antichitari</a></li>
+                <li><a href="#">Vinde Antichitari</a></li>
+                <li><a href="#">Evaluare Antichitari</a></li>
+                <li><a href="#">Anticariat Online</a></li>
+            </ul>
+
+        </div>
+
+        <div class="divider">
+            <img src="Devider 2.png" alt="divider">
+        </div>
+
+        <!-- PARTNERS -->
+        <div class="footer-col">
+
+            <h4>PARTENERI</h4>
+
+            <ul>
+                <li><a href="#">Joben Stil Mobilier</a></li>
+                <li><a href="#">Design Web</a></li>
+                <li><a href="#">DJ OLI – Pure Music</a></li>
+                <li><a href="#">Oameni Cu Ora</a></li>
+                <li><a href="#">Motolist</a></li>
+            </ul>
+
+        </div>
+
+        <div class="divider">
+            <img src="Devider 2.png" alt="divider">
+        </div>
+
+        <!-- NEWSLETTER -->
+        <div class="newsletter-form">
+
+            <h4>NEWSLETTER</h4>
+
+            <p>
+                Introdu adresa de e-mail ca sa primesti
+                informatii despre cele mai recente antichitati.
+            </p>
+
+            <input
+                type="email"
+                class="newsletter-input"
+                placeholder="Enter your e-mail"
+            >
+
+            <button class="primary-btn">
+                Subscribe
+            </button>
+
+            <div class="privacy">
+                Datele sunt confidentiale.
+            </div>
+
+        </div>
+
+        <div class="divider">
+            <img src="Devider 2.png" alt="divider">
+        </div>
+
+        <!-- FACEBOOK -->
+        <div class="footer-col">
+
+            <h4>FACEBOOK</h4>
+
+            <a href="https://www.facebook.com/"
+               target="_blank"
+               class="fb-simple">
+
+                <img src="Facebook oldsoul.png" alt="Facebook">
+
+            </a>
+
+            <div class="fb-text">
+                Da-ne like sa afli noutatile de pe pagina!
+            </div>
+
+            <a href="#" class="fb-text" id="ANCP">
+                ANCP
+            </a>
+
+        </div>
+
+    </div>
+
+    <!-- CONTACT STRIP -->
+    <div class="footer-contact">
+
+        <div class="footer-contact-inner">
+
+            <div class="footer-logo-small">
+                <img src="Logo oldsoul.png" alt="Logo">
+            </div>
+
+            <div class="contact-items">
+
+                <!-- ADDRESS -->
+                <div class="contact-item">
+
+                    <svg width="18" height="18" viewBox="0 0 24 24"
+                         fill="none" stroke="currentColor" stroke-width="1.8">
+
+                        <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
+                        <circle cx="12" cy="10" r="3"/>
+
+                    </svg>
+
+                    <div>
+
+                        <strong>Adresa Noastra</strong>
+
+                        Strada Florilor 14/1, MD-2068,
+                        <br>
+                        Chisinau, Republica Moldova
+
+                    </div>
+
+                </div>
+
+                <!-- PHONE -->
+                <div class="contact-item">
+
+                    <svg width="18" height="18" viewBox="0 0 24 24"
+                         fill="none" stroke="currentColor" stroke-width="1.8">
+
+                        <path d="M22 16.92v3a2 2 0 0 1-2.18 2
+                        19.79 19.79 0 0 1-8.63-3.07A19.5
+                        19.5 0 0 1 4.69 12a19.79 19.79
+                        0 0 1-3.07-8.67A2 2 0 0 1 3.6
+                        1.27h3a2 2 0 0 1 2 1.72
+                        12.84 12.84 0 0 0 .7 2.81
+                        2 2 0 0 1-.45 2.11L8.09 8.9
+                        a16 16 0 0 0 6 6l1.27-1.27
+                        a2 2 0 0 1 2.11-.45
+                        12.84 12.84 0 0 0 2.81.7
+                        A2 2 0 0 1 22 15.92z"/>
+
+                    </svg>
+
+                    <div>
+
+                        <strong>Telefon Suport</strong>
+
+                        Suna Dupa Autentificare
+
+                    </div>
+
+                </div>
+
+                <!-- EMAIL -->
+                <div class="contact-item">
+
+                    <svg width="18" height="18" viewBox="0 0 24 24"
+                         fill="none" stroke="currentColor" stroke-width="1.8">
+
+                        <path d="M4 4h16c1.1 0 2 .9 2 2v12
+                        c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6
+                        c0-1.1.9-2 2-2z"/>
+
+                        <polyline points="22,6 12,13 2,6"/>
+
+                    </svg>
+
+                    <div>
+
+                        <strong>Email Suport</strong>
+
+                        Click Aici
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</footer>
+
+<!-- =========================================================
+     COPYRIGHT
+========================================================= -->
+
+<div class="copyright-bar">
+
+    <span>
+        Copyright &copy; OldSoul Antiques By Natalia
+    </span>
+
+    <span>
+        OldSoul Antiques By Natalia
+    </span>
+
+    <span>
+        by <a href="#">Creative Stuff</a>
+    </span>
+
+</div>
+
+<!-- TOAST -->
+<div id="toast"></div>
+
+<!-- JS -->
+<script src="Script.js"></script>
+
+</body>
+</html>

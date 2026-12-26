@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>OldSoul Antiques by Natalia</title>
+
+  <!-- FONTS -->
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400;1,600&family=EB+Garamond:ital,wght@0,400;0,500;1,400&family=Cinzel:wght@400;500;600&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="HomePage.css">
+  <link rel="stylesheet" href="Style.css">
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav>
+  <a class="nav-logo" href="HomePage.html">
+    <img class="logo-emblem" src="Logo oldsoul.png" alt="Logo">
+  </a>
+
+  <ul class="nav-links">
+    <li><a href="HomePage.html">HomePage</a></li>
+    <li><a href="AboutUs.html">About us</a></li>
+    <li><a href="Products.html">Products</a></li>
+    <li><a href="Contacte.html">Contacts</a></li>
+  </ul>
+
+  <div class="nav-right">
+
+    <div class="search-box">
+      <input type="text" id="globalSearch" placeholder="Search...">
+      <i class="fa-solid fa-magnifying-glass"></i>
+    </div>
+
+    <a href="Favorite.html" class="icon-link">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+        <path d="M12 21s-8-4.5-8-11a4.5 4.5 0 0 1 8-2 4.5 4.5 0 0 1 8 2c0 6.5-8 11-8 11z"/>
+      </svg>
+    </a>
+
+    <div class="cart-icon">
+      <a href="Cos de cumparaturi.html">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+          <path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/>
+          <line x1="3" y1="6" x2="21" y2="6"/>
+          <path d="M16 10a4 4 0 0 1-8 0"/>
+        </svg>
+      </a>
+    </div>
+
+  </div>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-slide active" style="background-image: url('Front Homepage.jpg')">
+    <div class="hero-text">
+      <h1>Authentic antiques for souls with classic taste</h1>
+    </div>
+  </div>
+
+  <div class="hero-slide" style="background-image: url('Cadrul 2.png')">
+    <div class="hero-text">
+      <h1>Authentic antiques for souls with classic taste</h1>
+    </div>
+  </div>
+
+  <div class="hero-slide" style="background-image: url('Cadrul 7.jpg')">
+    <div class="hero-text">
+      <h1>Authentic antiques for souls with classic taste</h1>
+    </div>
+  </div>
+
+  <button class="hero-arrow left" onclick="heroSlide(-1)">
+    <img src="Arow hero stanga.png" alt="Arrow">
+  </button>
+
+  <button class="hero-arrow right" onclick="heroSlide(1)">
+    <img src="Arow hero dreapta.png" alt="Arrow">
+  </button>
+</section>
+
+<!-- CATEGORIES -->
+<section class="categories parchment-body">
+  <div class="category-grid">
+
+    <div class="cat-card" id="best-selling">
+      <h3>Best Selling</h3>
+      <div class="cat-divider"><img src="Devizer 1.png" alt="divider"></div>
+      <img src="Product 1 Aureus Temporis best selling.png" class="product-img" alt="">
+      <a href="Bestselling.html"><div class="cat-arrow"><img src="Arow.png" alt=""></div></a>
+    </div>
+
+    <div class="cat-card" id="top-selling">
+      <h3>Top Sellers</h3>
+      <div class="cat-divider"><img src="Devizer 1.png" alt="divider"></div>
+      <img src="Product 2 Emerald Lamp top selling.png" class="product-img" alt="">
+      <a href="TopSelling.html"><div class="cat-arrow"><img src="Arow.png" alt=""></div></a>
+    </div>
+
+    <div class="cat-card" id="for-the-home">
+      <h3>For the Home</h3>
+      <div class="cat-divider"><img src="Devizer 1.png" alt="divider"></div>
+      <img src="Product 3 Blue Gramaphone For the home.png" class="product-img" alt="">
+      <a href="ForHome.html"><div class="cat-arrow"><img src="Arow.png" alt=""></div></a>
+    </div>
+
+    <div class="cat-card" id="UpComing">
+      <h3>UpComing</h3>
+      <div class="cat-divider"><img src="Devizer 1.png" alt="divider"></div>
+      <img src="Product 4 Ghotic Renaissance Upcoming.png" class="product-img" alt="">
+      <a href="UpComing.html"><div class="cat-arrow"><img src="Arow.png" alt=""></div></a>
+    </div>
+
+  </div>
+</section>
+
+<!-- WHAT'S NEW -->
+<section class="whats-new parchment-body">
+  <div class="wn-box">
+
+    <div class="wn-label">
+      <h2>Whats<br>NEW</h2>
+      <img src="Devizer 1.png" class="wn-divider" alt="">
+    </div>
+
+    <div class="wn-products">
+
+      <div class="wn-product">
+        <img src="Product 1 Pocket Watch Whats New.png" class="product-img" alt="">
+        <div class="name">Pocket Watch</div>
+        <div class="price">Price: 1,340 MDL</div>
+      </div>
+
+      <div class="wn-divider-img"><img src="Devider 2.png" alt=""></div>
+
+      <div class="wn-product">
+        <img src="Product 2 Silver Globets  Whats New.png" class="product-img" alt="">
+        <div class="name">Silver Goblets</div>
+        <div class="price">Price: 2,310 MDL</div>
+      </div>
+
+      <div class="wn-divider-img"><img src="Devider 2.png" alt=""></div>
+
+      <div class="wn-product">
+        <img src="Product 3 Anubis Vase Whats New.png" class="product-img" alt="">
+        <div class="name">Anubis Vase</div>
+        <div class="price">Price: 3,670 MDL</div>
+      </div>
+
+      <div class="wn-divider-img"><img src="Devider 2.png" alt=""></div>
+
+      <div class="wn-product">
+        <img src="Product 4 Vintage Mirror Whats New.png" class="product-img" alt="">
+        <div class="name">Vintage Mirror</div>
+        <div class="price">Price: 2,890 MDL</div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- WHY US -->
+<section class="why-us parchment-body">
+
+  <img class="why-img" src="Why choose US homepage.jpg" alt="">
+
+  <div class="why-text">
+    <h2>Why Choose Us?</h2>
+
+    <p><strong>OldSoul Antiques by Natalia</strong> offers carefully selected antiques and vintage pieces that carry history, character, and authenticity.</p>
+
+    <p>We focus on genuine vintage value, not trends.</p>
+
+    <p>Our collection covers a variety of eras and styles.</p>
+
+    <p>Choosing OldSoul Antiques means selecting items with real heritage and distinct character.</p>
+  </div>
+
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-grid">
+
+    <div class="footer-col">
+      <h4>LINK-URI</h4>
+      <ul>
+        <li><a href="#">Antichitati Online</a></li>
+        <li><a href="#">Targ Antichitari</a></li>
+        <li><a href="#">Magazin Antichitari</a></li>
+        <li><a href="#">Cumpara Antichitari</a></li>
+        <li><a href="#">Vinde Antichitari</a></li>
+        <li><a href="#">Evaluare Antichitari</a></li>
+        <li><a href="#">Anticariat Online</a></li>
+      </ul>
+    </div>
+
+    <div class="divider"><img src="Devider 2.png" alt=""></div>
+
+    <div class="footer-col">
+      <h4>PARTENERI</h4>
+      <ul>
+        <li><a href="#">Joben Stil Mobilier</a></li>
+        <li><a href="#">Design Web</a></li>
+        <li><a href="#">DJ OLI – Pure Music</a></li>
+        <li><a href="#">Oameni Cu Ora</a></li>
+        <li><a href="#">Motolist</a></li>
+      </ul>
+    </div>
+
+    <div class="divider"><img src="Devider 2.png" alt=""></div>
+
+    <div class="newsletter-form">
+      <h4>NEWSLETTER</h4>
+      <p>Enter your email for updates.</p>
+
+      <input type="email" placeholder="Enter your e-mail">
+      <button class="primary-btn">Subscribe</button>
+
+      <div class="privacy">Confidential data.</div>
+    </div>
+
+    <div class="divider"><img src="Devider 2.png" alt=""></div>
+
+    <div class="footer-col">
+      <h4>FACEBOOK</h4>
+      <a href="https://www.facebook.com/" class="fb-simple">
+        <img src="Facebook oldsoul.png" alt="">
+      </a>
+      <div class="fb-text">Like us for updates!</div>
+    </div>
+
+  </div>
+
+  <div class="footer-contact">
+    <div class="footer-contact-inner">
+
+      <div class="footer-logo-small">
+        <img src="Logo oldsoul.png" alt="">
+      </div>
+
+      <div class="contact-items">
+
+        <div class="contact-item">
+          <div>
+            <strong>Address</strong><br>
+            Strada Florilor 14/1, Chisinau
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+  </div>
+
+</footer>
+
+<div class="copyright-bar">
+  <span>Copyright © OldSoul Antiques</span>
+</div>
+
+<script src="Script.js"></script>
+</body>
+</html>

@@ -1,0 +1,260 @@
+/* =========================================
+   CART SECTION
+========================================= */
+
+.cart-section{
+  width:100%;
+  padding:80px 6%;
+  background:url("Background.png");
+  background-size:cover;
+  background-position:center;
+}
+
+.cart-layout{
+  display:flex;
+  justify-content:space-between;
+  align-items:flex-start;
+  gap:60px;
+}
+
+/* =========================================
+   LEFT
+========================================= */
+
+.cart-left{
+  flex:1;
+}
+
+.page-title{
+  font-family:'Playfair Display', serif;
+  font-size:4rem;
+  color:#3d0a0a;
+  margin-bottom:35px;
+}
+
+.empty-cart-text{
+  font-family:'Cormorant Garamond', serif;
+  font-size:2rem;
+  color:#4a2b21;
+}
+
+/* =========================================
+   PRODUCT
+========================================= */
+
+.cart-product{
+  display:flex;
+  gap:28px;
+  padding-bottom:40px;
+  margin-bottom:40px;
+  border-bottom:1px solid rgba(70,40,25,.2);
+}
+
+.cart-product-image img{
+  width:180px;
+  height:180px;
+  object-fit:cover;
+}
+
+.cart-product-info{
+  display:flex;
+  flex-direction:column;
+}
+
+.cart-product-info h2{
+  font-family:'Playfair Display', serif;
+  font-size:3rem;
+  color:#3d0a0a;
+  margin-bottom:10px;
+}
+
+.cart-product-info p{
+  max-width:340px;
+  font-size:1.15rem;
+  line-height:1.4;
+  color:#4d3427;
+  margin-bottom:20px;
+}
+
+.cart-price{
+  font-family:'Playfair Display', serif;
+  font-size:3rem;
+  color:#3d0a0a;
+  margin-bottom:25px;
+}
+
+/* =========================================
+   ACTIONS
+========================================= */
+
+.cart-actions{
+  display:flex;
+  align-items:center;
+  gap:18px;
+}
+
+.quantity-box{
+  display:flex;
+  align-items:center;
+  gap:20px;
+  background:#f7f0e7;
+  border-radius:50px;
+  padding:8px 22px;
+}
+
+.quantity-box button{
+  border:none;
+  background:none;
+  font-size:2rem;
+  cursor:pointer;
+  color:#2b140f;
+}
+
+.quantity-box span{
+  font-size:2rem;
+  font-weight:600;
+  color:#2b140f;
+}
+
+.favorite-btn{
+  width:55px;
+  height:55px;
+  border-radius:50%;
+  border:1px solid rgba(60,30,20,.2);
+  background:#f7f0e7;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  cursor:pointer;
+  transition:.3s;
+}
+
+.favorite-btn:hover{
+  background:#3d0a0a;
+  color:#fff;
+}
+
+/* =========================================
+   SUMMARY
+========================================= */
+
+.cart-summary{
+  width:420px;
+  background:#f7f0e7;
+  padding:35px;
+  box-shadow:0 10px 30px rgba(0,0,0,.12);
+}
+
+.cart-summary h2{
+  font-family:'Playfair Display', serif;
+  font-size:3rem;
+  color:#3d0a0a;
+  margin-bottom:25px;
+}
+
+.promo-line{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  margin-bottom:25px;
+  color:#4a2b21;
+  font-size:1.2rem;
+}
+
+.summary-line{
+  display:flex;
+  justify-content:space-between;
+  margin-bottom:18px;
+  font-size:1.2rem;
+  color:#4a2b21;
+}
+
+.summary-total{
+  display:flex;
+  justify-content:space-between;
+  border-top:1px solid rgba(60,30,20,.2);
+  padding-top:20px;
+  margin-top:15px;
+  font-size:1.4rem;
+  color:#3d0a0a;
+  font-weight:600;
+}
+
+/* =========================================
+   BUTTONS
+========================================= */
+
+.checkout-main-btn{
+  width:100%;
+  height:60px;
+  border:none;
+  border-radius:50px;
+  background:#4b2115;
+  color:#fff;
+  font-size:1.3rem;
+  cursor:pointer;
+  margin-top:35px;
+  transition:.3s;
+}
+
+.checkout-main-btn:hover{
+  background:transparent;
+  border:3px solid #4b2115;
+  color:#4b2115;
+}
+
+.paypal-btn{
+  width:100%;
+  height:58px;
+  border-radius:50px;
+  border:1px solid rgba(60,30,20,.2);
+  background:#fff;
+  margin-top:16px;
+  font-size:1.5rem;
+  cursor:pointer;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  gap:10px;
+}
+
+/* =========================================
+   RESPONSIVE
+========================================= */
+
+@media(max-width:1100px){
+
+  .cart-layout{
+    flex-direction:column;
+  }
+
+  .cart-summary{
+    width:100%;
+  }
+
+}
+
+@media(max-width:700px){
+
+  .cart-product{
+    flex-direction:column;
+  }
+
+  .cart-product-image img{
+    width:100%;
+    height:auto;
+  }
+
+  .cart-product-info h2{
+    font-size:2.2rem;
+  }
+
+  .cart-price{
+    font-size:2.2rem;
+  }
+
+  .page-title{
+    font-size:3rem;
+  }
+
+}
